@@ -1,4 +1,4 @@
-# Proyecto 9 - CRUD de Gastos
+# Proyecto 4 - CRUD de Gastos
 
 [![Estado](https://img.shields.io/badge/status-completed-brightgreen)](https://github.com/xNeuNoRo/p4-control-gastos)
 [![Vite](https://img.shields.io/badge/bundler-vite-blue)](https://vitejs.dev/)
